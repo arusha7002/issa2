@@ -1,0 +1,61 @@
+.hidden {
+  display: none;
+}
+
+h1 {
+  text-shadow: 0 0 10px var(--pink);
+  padding-bottom: 50px;
+}
+
+#usergrid {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+
+}
+
+.usercard {
+  border: solid 2px var(--purple);
+  padding: 50px;
+  padding-bottom: 50px;
+  box-shadow: 0 0 20px var(--purple);
+  border-radius: 5px;
+}
+
+.usercard:hover {
+  background-color: var(--purple);
+  cursor: pointer;
+  transform: scale(1.1);
+  transition: 0.3s ease-in-out;
+}
+
+#challengepopup {
+  position: fixed;
+  top: 60%;
+  left: 50%;
+  transform: translate(-50% ,-50%) scale(1.1);
+  background-color: var(--bg-colour);
+  text-align: center;
+  padding: 30px;
+  transition: 0.5s ease;
+  text-shadow: 0 0 10px var(--pink);
+}
+
+#challengepopup button{
+  font-family: var(--font);
+  font-size: 0.75rem;
+  padding: 10px;
+  background-color: var(--purple);
+  cursor: pointer;
+  border-style: none;
+}
+
+#challengepopup button:hover{
+  transform:  scale(1.1);
+  transition: 0.5s cubic-bezier(0.075, 0.82, 0.165, 1);
+}
+
+#challengepopup.active{
+  opacity: 1;
+  transform: translate(-50%, -50%) scale(1.1);
+}

@@ -1,0 +1,81 @@
+
+:root{
+    --bg-colour: #030916;
+    --text-colour: #e7e2bb;
+    --pink: #f35bf3;
+    --purple: #8b6ac3;
+    --blue:#81b4ce;
+    --green: #00ff99;
+    --font: "Press Start 2P", cursive;
+    --scanline-color: #0a0a0a00;     
+    --scanline-shadow: #8b6ac326;  
+    --glitch-pink: #f35bf308;        
+    --glitch-blue: #81b4ce08;       
+    --flicker: #1210101a;
+    --dull-purple-bg: #1a1520;
+    --monitor-shell: #2a2235;
+    --monitor-shadow: #130f1a;
+    --startbtn-shadow: #3a2e4d;
+    --startbtn-side: #1a1520;
+    --font-content: "Genos", sans-serif;
+}
+
+body{
+    background-color: var(--bg-colour);
+    color: var(--text-colour);
+    font-family: var(--font);
+    text-align: center;
+    margin: 0;
+    padding: 40px;
+}
+
+h1{
+    font-size: 5rem;
+    text-align: center;
+    text-shadow: 0 0 10px var(--pink);
+}
+
+
+#glitch {
+    position: fixed;
+    top: 0; left: 0; width: 100%; height: 100%;
+   
+    background: 
+      
+        linear-gradient(var(--scanline-color) 70%, #8b6ac314 30%),
+
+        linear-gradient(to bottom, transparent 0%, #8b6ac333 90%, transparent 55%);
+
+    background-size: 100% 3px, 100% 20px; 
+    pointer-events: none;
+    z-index: 100;
+    
+
+    animation: roll 30s /*steps(30)*/  linear infinite; 
+}
+
+@keyframes roll {
+    from { background-position: 0 0, 0 -100vh; }
+    to { background-position: 0 0, 0 100vh; }
+}
+
+
+
+.glitch::after {
+    content: " ";
+    display: block;
+    position: absolute;
+    top: 0; left: 0; bottom: 0; right: 0;
+    background: #ffffff03; 
+    z-index: 1000;
+    pointer-events: none;
+    animation: glitching 0.05s infinite;
+}
+
+@keyframes glitching {
+    0% { opacity: 0; }
+    10% { opacity: 0.15; transform: scale(1.1); }
+    20% { opacity: 0; }
+    50% { opacity: 0.08; }
+    100% { opacity: 0; }
+}

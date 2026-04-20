@@ -1,0 +1,78 @@
+@keyframes sudden{
+  0% {opacity: 1;}
+  50% {opacity: 0.5;}
+  100% {opacity: 1;}
+}
+
+#turninfo {
+  text-align: center;
+  text-shadow: 0 0 15px var(--pink);
+  font-size: 1.3rem;
+  padding-bottom: 80px;
+  padding-top: 80px;
+}
+
+#board {
+  display: grid;
+  grid-template-columns: repeat(3, 100px);
+  gap:7px;
+  width: fit-content;
+  margin: 20px auto;
+  
+  box-shadow: 0 0 30px var(--purple);
+}
+
+#board.hidden {
+    display: none;
+}
+
+.cell {
+  width: 100px;
+  height: 100px;
+  font-size: 2rem;
+  background-color: var(--bg-colour);
+  color: var(--text-colour);
+  border: 1px dotted var(--purple);
+  cursor: pointer;
+  transition: all 0.4s ease;
+}
+
+.cell:hover{
+  transform: scale(1.05);
+}
+
+.cell.x{
+  color: var(--text-colour);
+  text-shadow: 0 0 10px var(--purple);
+}
+
+.cell.o{
+  color: var(--text-colour);
+  text-shadow: 0 0 10px var(--blue);
+}
+
+#gameover{
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: var(--bg-colour);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 100;
+  pointer-events: none;
+  opacity: 0;
+  transition: 0.2s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+
+}
+
+#gameover.active{
+  opacity: 1;
+}
+
+#gameovertext{
+  font-size: 3rem;
+  animation: sudden 0.5s infinite;
+}

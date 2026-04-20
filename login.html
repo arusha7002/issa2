@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Amarante&family=Estonia&family=Genos:ital,wght@0,100..900;1,100..900&family=Metamorphous&display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+        <title>LOGIN</title>
+        <link rel="stylesheet" href="loginstyle.css">
+        <link rel="stylesheet" href="style.css">
+    </head>
+    
+    <body>
+        <h1>Face ID</h1>
+        <div class="monitor">
+            <div class="glass">
+                <video id="video" autoplay playsinline></video>
+                <canvas id="canvas" width="400" height="300" class="hidden"></canvas>
+                <div class="caminfo"></div>
+            </div>
+            <div class="onlight"></div>
+        </div>
+
+        
+        <br>
+        <button id="loginbtn"><img src="images/start.png"/></button>
+        <p id="status"></p>
+
+
+        <script src="login.js"></script>
+
+    </body>
+</html>
